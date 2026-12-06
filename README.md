@@ -3,7 +3,7 @@
 MovieWatcher is a modern movie discovery app built with Vite. It uses the TMDb and OMDb APIs to deliver trending, popular, top-rated, and upcoming movies, plus search, detailed movie views, trailers, similar titles, and a personalized watchlist experience.
 
 ## Overview
-
+ 
 MovieWatcher is designed to feel fast and simple:
 
 1. The app loads and restores the saved theme and sign-in state.
