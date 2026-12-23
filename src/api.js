@@ -18,7 +18,7 @@ export const checkApiKeys = () => {
 async function fetchFromTMDb(endpoint, queryParams = "") {
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), 8000); // 8 second timeout
-
+ 
   try {
     let url = `${TMDB_BASE_URL}${endpoint}`;
     // If TMDB_API_KEY is an access token, it goes in header. 
