@@ -5,7 +5,7 @@ MovieWatcher is a modern movie discovery app built with Vite. It uses the TMDb a
 ## Overview 
  
 MovieWatcher is designed to feel fast and simple:
-
+ 
 1. The app loads and restores the saved theme and sign-in state.
 2. Movie categories are fetched from TMDb and rendered on the home screen.
 3. Search suggestions appear as the user types.
